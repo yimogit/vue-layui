@@ -1,3 +1,5 @@
+
+
 #vue-layui
 
 服务器到期，数据接口已不可用 T_T
@@ -6,6 +8,7 @@
 环境说明：
 Node.js >= 4.x
 npm >= 3.x
+安装依赖：`npm install`
 
 使用vue简单封装了一部分layui的组件
 参考文档：           
